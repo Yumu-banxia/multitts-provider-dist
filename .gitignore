@@ -1,0 +1,11 @@
+*.apk
+*.aab
+*.aar
+*.so
+*.onnx
+*.pem
+*.p12
+*.jks
+*.keystore
+secrets/
+dist/
